@@ -48,11 +48,11 @@ plugins {
 
 * 优化 项目文档，完善使用方法、平台支持、依赖库等信息；
 * 发布到 Maven Central 仓库；
-* 添加 Multiplatform平台的 io.ktor:ktor-client-core 依赖库版本为 3.6.1；
-* 添加 Multiplatform平台的 io.ktor:ktor-client-cio 依赖库版本为 3.6.1；
-* 添加 Multiplatform平台的 io.ktor:ktor-client-engine-defaults 依赖库版本为 3.6.1；
-* 添加 Multiplatform平台的 io.ktor:ktor-client-content-negotiation 依赖库版本为 3.6.1；
-* 添加 Multiplatform平台的 io.ktor:ktor-serialization-kotlinx-json 依赖库版本为 3.6.1；
-* 添加 Android平台的 io.ktor:ktor-client-android 依赖库版本为 3.6.1；
-* 添加 Desktop平台的 io.ktor:ktor-client-java 依赖库版本为 3.6.1；
-* 添加 iOS平台的 io.ktor:ktor-client-ios 依赖库版本为 3.6.1；
+* 添加 Multiplatform平台的 io.ktor:ktor-client-core 依赖库版本为 3.6.2；
+* 添加 Multiplatform平台的 io.ktor:ktor-client-cio 依赖库版本为 3.6.2；
+* 添加 Multiplatform平台的 io.ktor:ktor-client-engine-defaults 依赖库版本为 3.6.2；
+* 添加 Multiplatform平台的 io.ktor:ktor-client-content-negotiation 依赖库版本为 3.6.2；
+* 添加 Multiplatform平台的 io.ktor:ktor-serialization-kotlinx-json 依赖库版本为 3.6.2；
+* 添加 Android平台的 io.ktor:ktor-client-android 依赖库版本为 3.6.2；
+* 添加 Desktop平台的 io.ktor:ktor-client-java 依赖库版本为 3.6.2；
+* 添加 iOS平台的 io.ktor:ktor-client-ios 依赖库版本为 3.6.2；

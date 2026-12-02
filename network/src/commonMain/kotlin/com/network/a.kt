@@ -1,21 +1,19 @@
 package com.network
 
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import io.ktor.client.HttpClient
+import io.ktor.client.call.body
+import io.ktor.client.engine.cio.CIO
+import io.ktor.client.plugins.contentnegotiation.ContentNegotiation
+import io.ktor.client.request.get
+import io.ktor.client.statement.*
 
-//import androidx.compose.runtime.Composable
-//import androidx.compose.runtime.LaunchedEffect
-//import androidx.compose.runtime.getValue
-//import androidx.compose.runtime.mutableStateOf
-//import androidx.compose.runtime.remember
-//import androidx.compose.runtime.setValue
-//import io.ktor.client.HttpClient
-//import io.ktor.client.call.body
-//import io.ktor.client.engine.cio.CIO
-//import io.ktor.client.plugins.contentnegotiation.ContentNegotiation
-//import io.ktor.client.request.get
-//import io.ktor.serialization.kotlinx.json.json
-//import kotlinx.serialization.Serializable
-//import kotlinx.serialization.json.Json
-//
+
 //@Composable
 //fun a(): String{
 //    var wb by remember { mutableStateOf("") }
