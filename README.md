@@ -25,7 +25,22 @@
 
 ## 使用
 
-1. 使用ktor-serialization-kotlinx-json需要添加`plugin.serialization`插件，否则报错（注意在哪个模块或平台使用就在哪个模块或平台添加）；
+1. 在项目中添加依赖项的方法：
+
+```kotlin
+// 在项目的 build.gradle.kts 文件中添加依赖项
+kotlin {
+    sourceSets {
+        // 多平台，
+        commonMain.dependencies {
+            // 如果使用多平台 Jetpack Compose Multiplatform 项目，请添加以下依赖项
+            implementation("io.github.dxycw:network:1.0.0")
+        }
+    }
+}
+```
+
+2. 使用ktor-serialization-kotlinx-json需要添加`plugin.serialization`插件，否则报错（注意在哪个模块或平台使用就在哪个模块或平台添加）；
 
 ```kotlin
 plugins {
@@ -33,7 +48,7 @@ plugins {
 }
 ```
 
-2. 支持平台
+3. 支持平台
 
 | 平台                              | 是否支持 |
 |-----------------------------------|----------|
